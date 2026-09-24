@@ -1,0 +1,6 @@
+D3Opt builds on the public GGDOpt implementation:
+https://github.com/boyangzhang2000/GGDOpt
+
+This release contains source code only. Training data, checkpoints, experiment
+outputs, machine-specific paths, and repository history are intentionally
+excluded.

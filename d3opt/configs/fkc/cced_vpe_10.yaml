@@ -1,0 +1,16 @@
+num_particles: 64
+num_islands: 8
+beta_target: 10.0
+cess_target: 0.55
+beta_schedule_power: 1.0
+beta_search_tolerance: 0.000001
+max_terminal_tempering_steps: 100
+eta: 1.0
+archive_size: 64
+resample_ess_threshold: 0.65
+constraint_start_fraction: 0.35
+constraint_penalty_target: 20.0
+constraint_cess_target: 0.55
+constraint_schedule_power: 1.5
+constraint_feasibility_tolerance: 0.0
+constraint_max_terminal_steps: 100

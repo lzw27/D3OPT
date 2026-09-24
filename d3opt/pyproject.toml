@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "d3opt"
+version = "0.1.0"
+description = "Constraint-only diffusion training and derivative-free Feynman--Kac correction"
+requires-python = ">=3.11"
+dependencies = [
+  "einops>=0.7",
+  "numpy>=1.26",
+  "PyYAML>=6",
+  "scipy>=1.11",
+  "torch>=2.2",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["data", "guided_diffusion", "scripts", "util"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

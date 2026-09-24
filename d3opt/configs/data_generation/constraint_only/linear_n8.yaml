@@ -1,0 +1,12 @@
+task: linear_n8
+method: constraint_only
+sampling_mode: multi_rho_reference_rejection
+seed: 2025
+output_dir: data/constraint_only_linear_n8
+dimension: 8
+num_samples: 10000
+risk_levels: [0.05, 0.10, 0.15, 0.20]
+base_distribution: isotropic_gaussian
+base_scale: 1.0
+candidate_batch_size: 2048
+max_candidates: 100000

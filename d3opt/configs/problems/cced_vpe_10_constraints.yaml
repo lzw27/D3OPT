@@ -1,0 +1,11 @@
+name: cced_vpe_10
+model_dimension: 16
+source: "Alshammari et al. (2021), DOI 10.48084/etasr.4279; static no-loss adaptation"
+demand_mw: 2000.0
+wind:
+  rated_mw: 100.0
+  distribution: beta
+  alpha: 5.0
+  beta: 5.0
+p_min: [10.0, 20.0, 47.0, 20.0, 50.0, 70.0, 60.0, 70.0, 135.0, 150.0]
+p_max: [55.0, 80.0, 120.0, 130.0, 160.0, 240.0, 300.0, 340.0, 470.0, 470.0]
